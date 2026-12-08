@@ -1,15 +1,16 @@
 import songs from "./data/songs.json";
+import setlist from "./data/setlist-1830m.json";
 
 const t = {
-  badge: "Intro only · AKB48 2006–2013",
-  title: "AKB Intro Quiz",
-  blurb: "聽開頭三十秒，猜係邊首歌。音訊用 Apple Music 官方預覽，唔使下載完整歌曲。",
+  badge: "Intro only · 1830m 東京ドーム 2012",
+  title: "AKB 1830m Intro Quiz",
+  blurb: "只收錄「AKB48 in TOKYO DOME ～1830mの夢～」（2012年8月24–26日）三日 setlist 嘅歌。聽開頭三十秒，猜係邊首歌。音訊用 Apple Music 官方預覽。",
   rounds: "題數",
   mode: "答題方式",
   modeSearch: "打字搜尋",
   modeChoice: "四選一",
   start: "開始！",
-  poolNote: (n) => `曲庫 ${n} 首（有預覽）`,
+  poolNote: (n, total) => `曲庫 ${n} 首有預覽（1830m 三日 setlist 共 ${total} 首）`,
   round: (i, n) => `第 ${i} / ${n} 題`,
   score: (s, n) => `得分 ${s} / ${n}`,
   loading: "載入預覽中…",
@@ -27,6 +28,7 @@ const t = {
   skipped: "已跳過",
   answerWas: "正確答案",
   year: (y) => `${y} 年`,
+  days: (d) => `1830m 第${d.join("・")}日`,
   endTitle: "完啦！",
   playAgain: "再嚟一鋪",
   home: "返主頁",
@@ -119,18 +121,35 @@ function shapeMeta(picked) {
   };
 }
 
+function appleIds(song) {
+  return [...new Set([...(song.apples || []), song.apple].filter(Boolean).map(String))].slice(0, 6);
+}
+
+function searchTerm(song) {
+  const artist = song.artist && !/^AKB48/.test(song.artist) ? song.artist : "AKB48";
+  return `${artist} ${song.title}`;
+}
+
 async function fetchItunesMetaDirect(song) {
   let picked = null;
-  if (song.apple) {
+  const ids = appleIds(song);
+  if (ids.length) {
     const data = await jsonpItunes(
-      "https://itunes.apple.com/lookup?id=" + encodeURIComponent(song.apple) + "&country=jp",
+      "https://itunes.apple.com/lookup?id=" + encodeURIComponent(ids.join(",")) + "&country=jp",
     );
-    picked = pickPreview(data?.results);
+    const results = data?.results || [];
+    // keep the stored preference order
+    for (const id of ids) {
+      const hit = results.find(
+        (r) => String(r.trackId) === id && r.previewUrl && !NON_VOCAL.test(r.trackName || ""),
+      );
+      if (hit) { picked = hit; break; }
+    }
   }
   if (!picked?.previewUrl && song.title) {
     const data = await jsonpItunes(
       "https://itunes.apple.com/search?term=" +
-        encodeURIComponent("AKB48 " + song.title) +
+        encodeURIComponent(searchTerm(song)) +
         "&country=jp&media=music&entity=song&limit=8",
     );
     picked = pickPreview(data?.results);
@@ -144,8 +163,9 @@ async function fetchItunesMeta(song) {
   const task = (async () => {
     try {
       const params = new URLSearchParams();
-      if (song.apple) params.set("id", song.apple);
-      params.set("term", `AKB48 ${song.title}`);
+      const ids = appleIds(song);
+      if (ids.length) params.set("id", ids.join(","));
+      params.set("term", searchTerm(song));
       const res = await fetch(`/api/itunes?${params}`);
       if (res.ok) {
         const data = await res.json();
@@ -399,7 +419,7 @@ function renderHome() {
   start.querySelector("button").addEventListener("click", startGame);
   card.appendChild(start);
   card.appendChild(
-    el(`<p class="status" style="margin-top:0.9rem">${escapeHtml(t.poolNote(songs.length))}</p>`),
+    el(`<p class="status" style="margin-top:0.9rem">${escapeHtml(t.poolNote(songs.length, setlist.songs.length))}</p>`),
   );
   root.appendChild(card);
   root.appendChild(el(`<p class="foot">${escapeHtml(t.foot)}</p>`));
@@ -538,7 +558,7 @@ function renderReveal() {
   box.appendChild(el(`<p class="title">${escapeHtml(song.title)}</p>`));
   box.appendChild(
     el(
-      `<p class="sub">${escapeHtml(t.answerWas)} · ${escapeHtml(t.year(song.year || "?"))}${song.release === "single-a" ? " · A-side" : song.release === "single-b" ? " · coupling" : ""}</p>`,
+      `<p class="sub">${escapeHtml(t.answerWas)} · ${escapeHtml(t.year(song.year || "?"))}${song.days?.length ? " · " + escapeHtml(t.days(song.days)) : ""}${song.artist && !/^AKB48$/.test(song.artist) ? " · " + escapeHtml(song.artist) : ""}</p>`,
     ),
   );
   const links = el(`<div class="links"></div>`);

@@ -1,0 +1,1408 @@
+{
+  "concert": "AKB48 in TOKYO DOME ～1830mの夢～",
+  "venue": "東京ドーム",
+  "dates": [
+    "2012-08-24",
+    "2012-08-25",
+    "2012-08-26"
+  ],
+  "source": "https://48pedia.org/AKB48_in_TOKYO_DOME_%EF%BD%9E1830m%E3%81%AE%E5%A4%A2%EF%BD%9E",
+  "note": "Union of the three days' setlists, excluding overture. 48pedia spelling variants normalized to one canonical title.",
+  "songs": [
+    {
+      "id": "m001",
+      "title": "PARTYが始まるよ",
+      "days": [
+        24
+      ],
+      "aliases": [],
+      "inCatalog": false,
+      "preview": true
+    },
+    {
+      "id": "m002",
+      "title": "Dear my teacher",
+      "days": [
+        24
+      ],
+      "aliases": [
+        "Dear my teacher(chiimuA Ver.)",
+        "Dear my teacher(ちーむA Ver.)"
+      ],
+      "inCatalog": true,
+      "preview": true
+    },
+    {
+      "id": "m003",
+      "title": "毒リンゴを食べさせて",
+      "days": [
+        24
+      ],
+      "aliases": [],
+      "inCatalog": false,
+      "preview": true
+    },
+    {
+      "id": "m004",
+      "title": "会いたかった",
+      "days": [
+        24,
+        25,
+        26
+      ],
+      "aliases": [
+        "aitakatta",
+        "あいたかった"
+      ],
+      "inCatalog": true,
+      "preview": true
+    },
+    {
+      "id": "m005",
+      "title": "プラスティックの唇",
+      "days": [
+        24
+      ],
+      "aliases": [
+        "purasuteikkunokuchibiru(shinodamariko)",
+        "ぷらすてぃっくのくちびる(しのだまりこ)"
+      ],
+      "inCatalog": true,
+      "preview": true
+    },
+    {
+      "id": "m006",
+      "title": "Blue rose",
+      "days": [
+        24
+      ],
+      "aliases": [],
+      "inCatalog": true,
+      "preview": true
+    },
+    {
+      "id": "m007",
+      "title": "泣きながら微笑んで",
+      "days": [
+        24
+      ],
+      "aliases": [],
+      "inCatalog": false,
+      "preview": true
+    },
+    {
+      "id": "m008",
+      "title": "直角のSunshine",
+      "days": [
+        24
+      ],
+      "aliases": [
+        "直角Sunshine",
+        "chokkakuSunshine(Team 4)",
+        "ちょっかくSunshine(Team 4)"
+      ],
+      "inCatalog": true,
+      "preview": true
+    },
+    {
+      "id": "m009",
+      "title": "嵐の夜には",
+      "days": [
+        24
+      ],
+      "aliases": [
+        "arashinoyoruniha(Team B)",
+        "あらしのよるには(Team B)",
+        "arashinoyoruniha",
+        "あらしのよるには"
+      ],
+      "inCatalog": true,
+      "preview": true
+    },
+    {
+      "id": "m010",
+      "title": "AKB参上!",
+      "days": [
+        24
+      ],
+      "aliases": [
+        "AKBsanjou!(Team A)",
+        "AKBさんじょう!(Team A)",
+        "AKBsanjou!",
+        "AKBさんじょう!"
+      ],
+      "inCatalog": true,
+      "preview": true
+    },
+    {
+      "id": "m011",
+      "title": "いつか見た海の底",
+      "days": [
+        24,
+        25,
+        26
+      ],
+      "aliases": [
+        "いつかみた海の底",
+        "itsukamitauminosoko(Up-and-coming girls)",
+        "いつかみたうみのそこ(Up-and-coming girls)"
+      ],
+      "inCatalog": true,
+      "preview": true
+    },
+    {
+      "id": "m012",
+      "title": "NEW SHIP",
+      "days": [
+        24,
+        25,
+        26
+      ],
+      "aliases": [
+        "NEW SHIP(uta:supesharugaaruzuA)",
+        "NEW SHIP(うた:すぺしゃるがーるずA)"
+      ],
+      "inCatalog": true,
+      "preview": true
+    },
+    {
+      "id": "m013",
+      "title": "ミニスカートの妖精",
+      "days": [
+        24
+      ],
+      "aliases": [
+        "minisukaatonoyousei(izutarina,saiidoyokotaereina,hiratarina)",
+        "みにすかーとのようせい(いずたりな、さいーどよこたえれいな、ひらたりな)",
+        "minisukaatonoyousei(shimadaharuka,takeuchibiyuu,mori anna)",
+        "みにすかーとのようせい(しまだはるか、たけうちびゆう、もり あんな)"
+      ],
+      "inCatalog": true,
+      "preview": true
+    },
+    {
+      "id": "m014",
+      "title": "投げキッスで撃ち落とせ!",
+      "days": [
+        24
+      ],
+      "aliases": [
+        "投げキッスで撃ち落せ!"
+      ],
+      "inCatalog": false,
+      "preview": true
+    },
+    {
+      "id": "m015",
+      "title": "7時12分の初恋",
+      "days": [
+        24
+      ],
+      "aliases": [
+        "7toki12funnohatsukoi",
+        "7とき12ふんのはつこい"
+      ],
+      "inCatalog": true,
+      "preview": true
+    },
+    {
+      "id": "m016",
+      "title": "初日",
+      "days": [
+        24
+      ],
+      "aliases": [
+        "shonichi(Team B)",
+        "しょにち(Team B)",
+        "shonichi",
+        "しょにち"
+      ],
+      "inCatalog": true,
+      "preview": true
+    },
+    {
+      "id": "m017",
+      "title": "チームB推し",
+      "days": [
+        24
+      ],
+      "aliases": [
+        "chiimuBoshi(Team B)",
+        "ちーむBおし(Team B)",
+        "chiimuBoshi(chiimuAKBoshi)",
+        "ちーむBおし(ちーむAKBおし)"
+      ],
+      "inCatalog": true,
+      "preview": true
+    },
+    {
+      "id": "m018",
+      "title": "バッチコイK!",
+      "days": [
+        24
+      ],
+      "aliases": [],
+      "inCatalog": false,
+      "preview": false,
+      "excludedReason": "No Apple Music (JP) preview found"
+    },
+    {
+      "id": "m019",
+      "title": "ウッホウッホホ",
+      "days": [
+        24
+      ],
+      "aliases": [
+        "uhhouhhoho(Team K)",
+        "うっほうっほほ(Team K)"
+      ],
+      "inCatalog": true,
+      "preview": true
+    },
+    {
+      "id": "m020",
+      "title": "希望について",
+      "days": [
+        24
+      ],
+      "aliases": [],
+      "inCatalog": false,
+      "preview": true
+    },
+    {
+      "id": "m021",
+      "title": "夕陽を見ているか?",
+      "days": [
+        24,
+        25,
+        26
+      ],
+      "aliases": [
+        "yuuhiwomiteiruka?",
+        "ゆうひをみているか?",
+        "yuuhiwomiteiruka?(Team 4)",
+        "ゆうひをみているか?(Team 4)"
+      ],
+      "inCatalog": true,
+      "preview": true
+    },
+    {
+      "id": "m022",
+      "title": "風は吹いている",
+      "days": [
+        24,
+        25,
+        26
+      ],
+      "aliases": [
+        "kaze wa fuiteiru",
+        "kaze wa fuite iru",
+        "かぜはふいている",
+        "kazehafuiteiru"
+      ],
+      "inCatalog": true,
+      "preview": true
+    },
+    {
+      "id": "m023",
+      "title": "君と虹と太陽と",
+      "days": [
+        24
+      ],
+      "aliases": [
+        "kuntonijitotaiyouto",
+        "くんとにじとたいようと"
+      ],
+      "inCatalog": true,
+      "preview": true
+    },
+    {
+      "id": "m024",
+      "title": "BINGO!",
+      "days": [
+        24,
+        25,
+        26
+      ],
+      "aliases": [],
+      "inCatalog": true,
+      "preview": true
+    },
+    {
+      "id": "m025",
+      "title": "10年桜",
+      "days": [
+        24,
+        25,
+        26
+      ],
+      "aliases": [
+        "10nensakura",
+        "10ねんさくら"
+      ],
+      "inCatalog": true,
+      "preview": true
+    },
+    {
+      "id": "m026",
+      "title": "胡桃とダイアローグ",
+      "days": [
+        24,
+        25,
+        26
+      ],
+      "aliases": [
+        "kurumitodaiaroogu (uta:team A)",
+        "くるみとだいあろーぐ (うた:team A)"
+      ],
+      "inCatalog": true,
+      "preview": true
+    },
+    {
+      "id": "m027",
+      "title": "RUN RUN RUN",
+      "days": [
+        24
+      ],
+      "aliases": [],
+      "inCatalog": true,
+      "preview": true
+    },
+    {
+      "id": "m028",
+      "title": "Baby! Baby! Baby!",
+      "days": [
+        24,
+        25,
+        26
+      ],
+      "aliases": [],
+      "inCatalog": true,
+      "preview": true
+    },
+    {
+      "id": "m029",
+      "title": "涙サプライズ!",
+      "days": [
+        24
+      ],
+      "aliases": [
+        "namidasapuraizu!",
+        "なみださぷらいず!"
+      ],
+      "inCatalog": true,
+      "preview": true
+    },
+    {
+      "id": "m030",
+      "title": "上からマリコ",
+      "days": [
+        24,
+        25,
+        26
+      ],
+      "aliases": [
+        "uekaramariko",
+        "うえからまりこ"
+      ],
+      "inCatalog": true,
+      "preview": true
+    },
+    {
+      "id": "m031",
+      "title": "君のことが好きだから",
+      "days": [
+        24,
+        25,
+        26
+      ],
+      "aliases": [
+        "君の事が好きだから",
+        "kunnokotogasukidakara",
+        "くんのことがすきだから"
+      ],
+      "inCatalog": true,
+      "preview": true
+    },
+    {
+      "id": "m032",
+      "title": "RIVER",
+      "days": [
+        24,
+        25,
+        26
+      ],
+      "aliases": [
+        "ribaa",
+        "りばー",
+        "リヴァー"
+      ],
+      "inCatalog": true,
+      "preview": true
+    },
+    {
+      "id": "m033",
+      "title": "Beginner",
+      "days": [
+        24,
+        25,
+        26
+      ],
+      "aliases": [
+        "biginaa",
+        "びぎなー"
+      ],
+      "inCatalog": true,
+      "preview": true
+    },
+    {
+      "id": "m034",
+      "title": "大声ダイヤモンド",
+      "days": [
+        24,
+        25,
+        26
+      ],
+      "aliases": [
+        "oogoe diamond",
+        "ogoe diamond",
+        "oogoe daiyamondo",
+        "おおごえだいやもんど",
+        "oogoedaiyamondo(Team A)",
+        "おおごえだいやもんど(Team A)"
+      ],
+      "inCatalog": true,
+      "preview": true
+    },
+    {
+      "id": "m035",
+      "title": "言い訳Maybe",
+      "days": [
+        24,
+        25,
+        26
+      ],
+      "aliases": [
+        "iiwake maybe",
+        "iiwake meibii",
+        "いいわけめいびー",
+        "いいわけMaybe"
+      ],
+      "inCatalog": true,
+      "preview": true
+    },
+    {
+      "id": "m036",
+      "title": "Everyday、カチューシャ",
+      "days": [
+        24,
+        25,
+        26
+      ],
+      "aliases": [
+        "everyday kachuusha",
+        "everyday kachusha",
+        "えぶりでいかちゅーしゃ",
+        "エビカツ",
+        "Everyday、かちゅーしゃ"
+      ],
+      "inCatalog": true,
+      "preview": true
+    },
+    {
+      "id": "m037",
+      "title": "ポニーテールとシュシュ",
+      "days": [
+        24,
+        25,
+        26
+      ],
+      "aliases": [
+        "ponytail to shushu",
+        "poniiteeru to shushu",
+        "ponyteeru to chouchou",
+        "ぽにーてーるとしゅしゅ",
+        "ポニシュ"
+      ],
+      "inCatalog": true,
+      "preview": true
+    },
+    {
+      "id": "m038",
+      "title": "フライングゲット",
+      "days": [
+        24,
+        25,
+        26
+      ],
+      "aliases": [
+        "flying get",
+        "furaingu getto",
+        "ふらいんぐげっと",
+        "フラゲ"
+      ],
+      "inCatalog": true,
+      "preview": true
+    },
+    {
+      "id": "m039",
+      "title": "真夏のSounds good !",
+      "days": [
+        24,
+        25,
+        26
+      ],
+      "aliases": [
+        "manatsu no sounds good",
+        "manatsu no saunzu guddo",
+        "まなつのさうんずぐっど",
+        "まなつのSounds good !"
+      ],
+      "inCatalog": true,
+      "preview": true
+    },
+    {
+      "id": "m040",
+      "title": "青空のそばにいて",
+      "days": [
+        24
+      ],
+      "aliases": [],
+      "inCatalog": false,
+      "preview": true
+    },
+    {
+      "id": "m041",
+      "title": "ギンガムチェック",
+      "days": [
+        24,
+        25,
+        26
+      ],
+      "aliases": [
+        "gingham check",
+        "gingamu chekku",
+        "ぎんがむちぇっく"
+      ],
+      "inCatalog": true,
+      "preview": true
+    },
+    {
+      "id": "m042",
+      "title": "あなたがいてくれたから",
+      "days": [
+        24
+      ],
+      "aliases": [
+        "anatagaitekuretakara"
+      ],
+      "inCatalog": true,
+      "preview": true
+    },
+    {
+      "id": "m043",
+      "title": "少女たちよ",
+      "days": [
+        24,
+        25,
+        26
+      ],
+      "aliases": [
+        "shoujotachiyo",
+        "しょうじょたちよ"
+      ],
+      "inCatalog": true,
+      "preview": true
+    },
+    {
+      "id": "m044",
+      "title": "ヘビーローテーション",
+      "days": [
+        24,
+        25,
+        26
+      ],
+      "aliases": [
+        "heavy rotation",
+        "hebii rooteeshon",
+        "へびーろーてーしょん",
+        "ヘビロテ"
+      ],
+      "inCatalog": true,
+      "preview": true
+    },
+    {
+      "id": "m045",
+      "title": "ひこうき雲",
+      "days": [
+        24
+      ],
+      "aliases": [
+        "hikoukikumo(Team A)",
+        "ひこうきくも(Team A)",
+        "hikoukikumo",
+        "ひこうきくも",
+        "hikoukikumo (shiataagaaruzuver.)",
+        "ひこうきくも (しあたーがーるずver.)"
+      ],
+      "inCatalog": true,
+      "preview": true
+    },
+    {
+      "id": "m046",
+      "title": "アボガドじゃね～し…",
+      "days": [
+        25
+      ],
+      "aliases": [
+        "abogadojane~shi・・・(watanabemayu,sasuhararino)",
+        "あぼがどじゃね~し・・・(わたなべまゆ、さすはらりの)",
+        "abogadojane~shi…",
+        "あぼがどじゃね〜し…"
+      ],
+      "inCatalog": true,
+      "preview": true
+    },
+    {
+      "id": "m047",
+      "title": "パジャマドライブ",
+      "days": [
+        25
+      ],
+      "aliases": [
+        "pajamadoraibu(Team B)",
+        "ぱじゃまどらいぶ(Team B)"
+      ],
+      "inCatalog": true,
+      "preview": true
+    },
+    {
+      "id": "m048",
+      "title": "スカート、ひらり",
+      "days": [
+        25
+      ],
+      "aliases": [
+        "sukaato,hirari",
+        "すかーと、ひらり",
+        "sukaato,hirari(Album Mix)",
+        "すかーと、ひらり(Album Mix)"
+      ],
+      "inCatalog": true,
+      "preview": true
+    },
+    {
+      "id": "m049",
+      "title": "ゼロサム太陽",
+      "days": [
+        25
+      ],
+      "aliases": [
+        "zerosamutaiyou(uta:team K)",
+        "ぜろさむたいよう(うた:team K)",
+        "zerosamutaiyou",
+        "ぜろさむたいよう"
+      ],
+      "inCatalog": true,
+      "preview": true
+    },
+    {
+      "id": "m050",
+      "title": "家出の夜",
+      "days": [
+        25
+      ],
+      "aliases": [
+        "iedenoyoru(Team K)",
+        "いえでのよる(Team K)"
+      ],
+      "inCatalog": true,
+      "preview": true
+    },
+    {
+      "id": "m051",
+      "title": "Hate",
+      "days": [
+        25
+      ],
+      "aliases": [],
+      "inCatalog": true,
+      "preview": true
+    },
+    {
+      "id": "m052",
+      "title": "軽蔑していた愛情",
+      "days": [
+        25
+      ],
+      "aliases": [
+        "keibetsushiteitaaijou",
+        "けいべつしていたあいじょう"
+      ],
+      "inCatalog": true,
+      "preview": true
+    },
+    {
+      "id": "m053",
+      "title": "僕たちは今話し合うべきなんだ",
+      "days": [
+        25
+      ],
+      "aliases": [
+        "bokutachiha ima hanashiaubekinanda(itanoyumi,kashiwagiyuki)",
+        "ぼくたちは いま はなしあうべきなんだ(いたのゆみ、かしわぎゆき)"
+      ],
+      "inCatalog": true,
+      "preview": true
+    },
+    {
+      "id": "m054",
+      "title": "雨の動物園",
+      "days": [
+        25
+      ],
+      "aliases": [],
+      "inCatalog": false,
+      "preview": true
+    },
+    {
+      "id": "m055",
+      "title": "ガラスのI LOVE YOU",
+      "days": [
+        25
+      ],
+      "aliases": [
+        "garasuno I LOVE YOU",
+        "がらすの I LOVE YOU"
+      ],
+      "inCatalog": true,
+      "preview": true
+    },
+    {
+      "id": "m056",
+      "title": "天使のしっぽ",
+      "days": [
+        25
+      ],
+      "aliases": [
+        "tenshinoshippo(Team B)",
+        "てんしのしっぽ(Team B)",
+        "tenshinoshippo",
+        "てんしのしっぽ"
+      ],
+      "inCatalog": true,
+      "preview": true
+    },
+    {
+      "id": "m057",
+      "title": "ノーカン",
+      "days": [
+        25
+      ],
+      "aliases": [
+        "nookan(Team B)",
+        "のーかん(Team B)",
+        "nookan",
+        "のーかん"
+      ],
+      "inCatalog": true,
+      "preview": true
+    },
+    {
+      "id": "m058",
+      "title": "ワッショイB!",
+      "days": [
+        25
+      ],
+      "aliases": [
+        "wasshoiB!(Team B)",
+        "わっしょいB!(Team B)"
+      ],
+      "inCatalog": true,
+      "preview": true
+    },
+    {
+      "id": "m059",
+      "title": "パレオはエメラルド",
+      "days": [
+        25
+      ],
+      "aliases": [],
+      "inCatalog": false,
+      "preview": true
+    },
+    {
+      "id": "m060",
+      "title": "走れ!ペンギン",
+      "days": [
+        25
+      ],
+      "aliases": [
+        "hashire!pengin(Team 4)",
+        "はしれ!ぺんぎん(Team 4)",
+        "hashire! pengin(uta:team 4)",
+        "はしれ! ぺんぎん(うた:team 4)",
+        "hashire!pengin",
+        "はしれ!ぺんぎん"
+      ],
+      "inCatalog": true,
+      "preview": true
+    },
+    {
+      "id": "m061",
+      "title": "僕の太陽",
+      "days": [
+        25
+      ],
+      "aliases": [
+        "bokunotaiyou",
+        "ぼくのたいよう",
+        "bokunotaiyou(Team 4)",
+        "ぼくのたいよう(Team 4)"
+      ],
+      "inCatalog": true,
+      "preview": true
+    },
+    {
+      "id": "m062",
+      "title": "ナギイチ",
+      "days": [
+        25
+      ],
+      "aliases": [],
+      "inCatalog": false,
+      "preview": true
+    },
+    {
+      "id": "m063",
+      "title": "てもでもの涙",
+      "days": [
+        25
+      ],
+      "aliases": [
+        "temodemononamida(Team B)",
+        "てもでものなみだ(Team B)",
+        "temodemononamida",
+        "てもでものなみだ"
+      ],
+      "inCatalog": true,
+      "preview": true
+    },
+    {
+      "id": "m064",
+      "title": "制服レジスタンス",
+      "days": [
+        25
+      ],
+      "aliases": [
+        "制服レジンスタンス",
+        "seifukurejisutansu(Team K)",
+        "せいふくれじすたんす(Team K)"
+      ],
+      "inCatalog": true,
+      "preview": true
+    },
+    {
+      "id": "m065",
+      "title": "抱きしめられたら",
+      "days": [
+        25
+      ],
+      "aliases": [
+        "dakishimeraretara(Team K)",
+        "だきしめられたら(Team K)"
+      ],
+      "inCatalog": true,
+      "preview": true
+    },
+    {
+      "id": "m066",
+      "title": "初めてのジェリービーンズ",
+      "days": [
+        25
+      ],
+      "aliases": [
+        "hajimetenojieriibiinzu(himawarikumi)",
+        "はじめてのじぇりーびーんず(ひまわりくみ)",
+        "hajimetenojieriibiinzu(Himawarigumi)",
+        "はじめてのじぇりーびーんず(Himawarigumi)"
+      ],
+      "inCatalog": true,
+      "preview": true
+    },
+    {
+      "id": "m067",
+      "title": "Show fight!",
+      "days": [
+        25
+      ],
+      "aliases": [
+        "Show fight !(uta:fuyuuchaagaaruzu)",
+        "Show fight !(うた:ふゅーちゃーがーるず)"
+      ],
+      "inCatalog": true,
+      "preview": true
+    },
+    {
+      "id": "m068",
+      "title": "ドレミファ音痴",
+      "days": [
+        25
+      ],
+      "aliases": [
+        "doremifaonchi(uta:nekusutogaaruzu)",
+        "どれみふぁおんち(うた:ねくすとがーるず)"
+      ],
+      "inCatalog": true,
+      "preview": true
+    },
+    {
+      "id": "m069",
+      "title": "なんてボヘミアン",
+      "days": [
+        25
+      ],
+      "aliases": [
+        "nantebohemian(uta:andaagaaruzu)",
+        "なんてぼへみあん(うた:あんだーがーるず)"
+      ],
+      "inCatalog": true,
+      "preview": true
+    },
+    {
+      "id": "m070",
+      "title": "さくらんぼと孤独",
+      "days": [
+        25
+      ],
+      "aliases": [
+        "sakuranbotokodoku(Teamkenkyuusei)",
+        "さくらんぼとこどく(Teamけんきゅうせい)",
+        "sakuranbotokodoku(kenkyuusei)",
+        "さくらんぼとこどく(けんきゅうせい)"
+      ],
+      "inCatalog": true,
+      "preview": true
+    },
+    {
+      "id": "m071",
+      "title": "キスだって左利き",
+      "days": [
+        25,
+        26
+      ],
+      "aliases": [],
+      "inCatalog": false,
+      "preview": true
+    },
+    {
+      "id": "m072",
+      "title": "ヴァージニティー",
+      "days": [
+        25,
+        26
+      ],
+      "aliases": [
+        "ヴァージニティ",
+        "バージニティー"
+      ],
+      "inCatalog": false,
+      "preview": true
+    },
+    {
+      "id": "m073",
+      "title": "チャイムはLOVE SONG",
+      "days": [
+        25
+      ],
+      "aliases": [
+        "chaimuhaLOVE SONG",
+        "ちゃいむはLOVE SONG"
+      ],
+      "inCatalog": true,
+      "preview": true
+    },
+    {
+      "id": "m074",
+      "title": "誰かのために",
+      "days": [
+        25
+      ],
+      "aliases": [],
+      "inCatalog": false,
+      "preview": true
+    },
+    {
+      "id": "m075",
+      "title": "思い出のほとんど",
+      "days": [
+        25
+      ],
+      "aliases": [
+        "omoidenohotondo(takahashiminami,maedaatsuko)",
+        "おもいでのほとんど(たかはしみなみ、まえだあつこ)"
+      ],
+      "inCatalog": true,
+      "preview": true
+    },
+    {
+      "id": "m076",
+      "title": "重力シンパシー",
+      "days": [
+        25
+      ],
+      "aliases": [
+        "juuryokushinpashii(chiimusapuraizu)",
+        "じゅうりょくしんぱしー(ちーむさぷらいず)",
+        "juuryokushinpashii",
+        "じゅうりょくしんぱしー"
+      ],
+      "inCatalog": true,
+      "preview": true
+    },
+    {
+      "id": "m077",
+      "title": "ファースト・ラビット",
+      "days": [
+        25,
+        26
+      ],
+      "aliases": [
+        "ファーストラビット",
+        "faasuto・rabitto",
+        "ふぁーすと・らびっと"
+      ],
+      "inCatalog": true,
+      "preview": true
+    },
+    {
+      "id": "m078",
+      "title": "青空よ寂しくないか?",
+      "days": [
+        25
+      ],
+      "aliases": [
+        "青空よ 寂しくないか?",
+        "aozorayo sabishikunaika?(AKB48+SKE48+NMB48+HKT48)",
+        "あおぞらよ さびしくないか?(AKB48+SKE48+NMB48+HKT48)"
+      ],
+      "inCatalog": true,
+      "preview": true
+    },
+    {
+      "id": "m079",
+      "title": "桜の花びら",
+      "days": [
+        26
+      ],
+      "aliases": [
+        "sakuranohanabira ~maedaatsuko solo ver.~",
+        "さくらのはなびら ~まえだあつこ solo ver.~"
+      ],
+      "inCatalog": true,
+      "preview": true
+    },
+    {
+      "id": "m080",
+      "title": "Pioneer",
+      "days": [
+        26
+      ],
+      "aliases": [],
+      "inCatalog": true,
+      "preview": true
+    },
+    {
+      "id": "m081",
+      "title": "RESET",
+      "days": [
+        26
+      ],
+      "aliases": [],
+      "inCatalog": true,
+      "preview": true
+    },
+    {
+      "id": "m082",
+      "title": "シアターの女神",
+      "days": [
+        26
+      ],
+      "aliases": [
+        "shiataanomegami(Team B)",
+        "しあたーのめがみ(Team B)"
+      ],
+      "inCatalog": true,
+      "preview": true
+    },
+    {
+      "id": "m083",
+      "title": "初恋は実らない",
+      "days": [
+        26
+      ],
+      "aliases": [],
+      "inCatalog": false,
+      "preview": false,
+      "excludedReason": "No Apple Music (JP) preview found"
+    },
+    {
+      "id": "m084",
+      "title": "スキャンダラスに行こう!",
+      "days": [
+        26
+      ],
+      "aliases": [
+        "スキャンダラスで行こう!",
+        "スキャンダラスに行こう",
+        "sukyandarasuniikou(kojimaharuna,ooshimayuuko)",
+        "すきゃんだらすにいこう(こじまはるな、おおしまゆうこ)",
+        "sukyandarasuniikou!",
+        "すきゃんだらすにいこう!"
+      ],
+      "inCatalog": true,
+      "preview": true
+    },
+    {
+      "id": "m085",
+      "title": "向日葵",
+      "days": [
+        26
+      ],
+      "aliases": [
+        "himawari",
+        "ひまわり",
+        "himawari(Team 4)",
+        "ひまわり(Team 4)"
+      ],
+      "inCatalog": true,
+      "preview": true
+    },
+    {
+      "id": "m086",
+      "title": "口移しのチョコレート",
+      "days": [
+        26
+      ],
+      "aliases": [
+        "kuchiutsushinochokoreeto(Team B)",
+        "くちうつしのちょこれーと(Team B)"
+      ],
+      "inCatalog": true,
+      "preview": true
+    },
+    {
+      "id": "m087",
+      "title": "ハート型ウイルス",
+      "days": [
+        26
+      ],
+      "aliases": [
+        "haatokatauirusu(Team A)",
+        "はーとかたういるす(Team A)",
+        "haatokatauirusu",
+        "はーとかたういるす"
+      ],
+      "inCatalog": true,
+      "preview": true
+    },
+    {
+      "id": "m088",
+      "title": "キャンディー",
+      "days": [
+        26
+      ],
+      "aliases": [
+        "キャンディ",
+        "kyandii(Team B)",
+        "きゃんでぃー(Team B)"
+      ],
+      "inCatalog": true,
+      "preview": true
+    },
+    {
+      "id": "m089",
+      "title": "ハッピーA",
+      "days": [
+        26
+      ],
+      "aliases": [],
+      "inCatalog": false,
+      "preview": false,
+      "excludedReason": "No Apple Music (JP) preview found"
+    },
+    {
+      "id": "m090",
+      "title": "Only today",
+      "days": [
+        26
+      ],
+      "aliases": [
+        "Only TODAY"
+      ],
+      "inCatalog": true,
+      "preview": true
+    },
+    {
+      "id": "m091",
+      "title": "転がる石になれ",
+      "days": [
+        26
+      ],
+      "aliases": [
+        "korogaruishininare",
+        "ころがるいしになれ",
+        "korogaruishininare(chiimuK Ver.)",
+        "ころがるいしになれ(ちーむK Ver.)"
+      ],
+      "inCatalog": true,
+      "preview": true
+    },
+    {
+      "id": "m092",
+      "title": "みなさんもご一緒に",
+      "days": [
+        26
+      ],
+      "aliases": [
+        "minasanmogoisshoni(Team B)",
+        "みなさんもごいっしょに(Team B)"
+      ],
+      "inCatalog": true,
+      "preview": true
+    },
+    {
+      "id": "m093",
+      "title": "黄金センター",
+      "days": [
+        26
+      ],
+      "aliases": [
+        "ougonsentaa(Teamkenkyuusei)",
+        "おうごんせんたー(Teamけんきゅうせい)",
+        "ougonsentaa (uta:teamkenkyuusei)",
+        "おうごんせんたー (うた:teamけんきゅうせい)",
+        "ougonsentaa",
+        "おうごんせんたー"
+      ],
+      "inCatalog": true,
+      "preview": true
+    },
+    {
+      "id": "m094",
+      "title": "虫のバラード",
+      "days": [
+        26
+      ],
+      "aliases": [
+        "mushinobaraado(Team K)",
+        "むしのばらーど(Team K)"
+      ],
+      "inCatalog": true,
+      "preview": true
+    },
+    {
+      "id": "m095",
+      "title": "渚のCHERRY",
+      "days": [
+        26
+      ],
+      "aliases": [],
+      "inCatalog": false,
+      "preview": true
+    },
+    {
+      "id": "m096",
+      "title": "黒い天使",
+      "days": [
+        26
+      ],
+      "aliases": [
+        "kuroitenshi(Team A)",
+        "くろいてんし(Team A)"
+      ],
+      "inCatalog": true,
+      "preview": true
+    },
+    {
+      "id": "m097",
+      "title": "アイドルなんて呼ばないで",
+      "days": [
+        26
+      ],
+      "aliases": [
+        "aidorunanteyobanaide",
+        "あいどるなんてよばないで",
+        "aidorunanteyobanaide(Team 4)",
+        "あいどるなんてよばないで(Team 4)"
+      ],
+      "inCatalog": true,
+      "preview": true
+    },
+    {
+      "id": "m098",
+      "title": "君は僕だ",
+      "days": [
+        26
+      ],
+      "aliases": [],
+      "inCatalog": false,
+      "preview": true
+    },
+    {
+      "id": "m099",
+      "title": "手をつなぎながら",
+      "days": [
+        26
+      ],
+      "aliases": [
+        "tewotsunaginagara",
+        "てをつなぎながら"
+      ],
+      "inCatalog": true,
+      "preview": true
+    },
+    {
+      "id": "m100",
+      "title": "ここにいたこと",
+      "days": [
+        26
+      ],
+      "aliases": [
+        "kokoniitakoto",
+        "kokoniitakoto(AKB48+SKE48+SDN48+NMB48)",
+        "ここにいたこと(AKB48+SKE48+SDN48+NMB48)"
+      ],
+      "inCatalog": true,
+      "preview": true
+    },
+    {
+      "id": "m101",
+      "title": "夢の河",
+      "days": [
+        26
+      ],
+      "aliases": [
+        "yumenokawa",
+        "ゆめのかわ"
+      ],
+      "inCatalog": true,
+      "preview": true
+    },
+    {
+      "id": "m102",
+      "title": "桜の花びらたち",
+      "days": [
+        26
+      ],
+      "aliases": [
+        "sakuranohanabiratachi",
+        "さくらのはなびらたち",
+        "sakuranohanabiratachi(chiimuA Ver.)",
+        "さくらのはなびらたち(ちーむA Ver.)"
+      ],
+      "inCatalog": true,
+      "preview": true
+    }
+  ]
+}
