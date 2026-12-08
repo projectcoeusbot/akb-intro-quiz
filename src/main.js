@@ -147,7 +147,10 @@ async function fetchItunesMeta(song) {
       if (song.apple) params.set("id", song.apple);
       params.set("term", `AKB48 ${song.title}`);
       const res = await fetch(`/api/itunes?${params}`);
-      if (res.ok) return res.json();
+      if (res.ok) {
+        const data = await res.json();
+        if (data?.previewUrl) return data;
+      }
     } catch {}
     return fetchItunesMetaDirect(song);
   })();

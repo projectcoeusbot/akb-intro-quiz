@@ -11,14 +11,18 @@ function json(data, init = {}) {
   return new Response(JSON.stringify(data), { ...init, headers });
 }
 
+const ITUNES_HEADERS = {
+  Accept: "application/json",
+  "User-Agent":
+    "Mozilla/5.0 (compatible; AKBIntroQuiz/1.0; +https://akb-intro-quiz.vickfct.workers.dev)",
+};
+
 async function itunesLookup(ids) {
   const url =
     "https://itunes.apple.com/lookup?id=" +
     encodeURIComponent(ids.join(",")) +
     "&country=jp";
-  const res = await fetch(url, {
-    headers: { Accept: "application/json" },
-  });
+  const res = await fetch(url, { headers: ITUNES_HEADERS });
   if (!res.ok) throw new Error("iTunes lookup failed: " + res.status);
   return res.json();
 }
@@ -28,9 +32,7 @@ async function itunesSearch(term) {
     "https://itunes.apple.com/search?term=" +
     encodeURIComponent(term) +
     "&country=jp&media=music&entity=song&limit=8";
-  const res = await fetch(url, {
-    headers: { Accept: "application/json" },
-  });
+  const res = await fetch(url, { headers: ITUNES_HEADERS });
   if (!res.ok) throw new Error("iTunes search failed: " + res.status);
   return res.json();
 }
@@ -94,9 +96,19 @@ export default {
           },
         );
       } catch (err) {
+        // Apple often blocks Workers egress (403). Client falls back to JSONP.
         return json(
-          { error: String(err?.message || err) },
-          { status: 502 },
+          {
+            previewUrl: "",
+            artworkUrl: "",
+            trackName: "",
+            error: String(err?.message || err),
+            clientFallback: true,
+          },
+          {
+            status: 200,
+            headers: { "Cache-Control": "public, max-age=60" },
+          },
         );
       }
     }

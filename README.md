@@ -49,6 +49,6 @@ Requires `CLOUDFLARE_API_TOKEN` and account id in `wrangler.jsonc`.
 
 ## Gaps / notes
 
-- Preview URLs can change; the Worker `/api/itunes` (and client JSONP fallback) resolve them at play time.
+- Preview URLs can change; resolved at play time via Worker `/api/itunes` when Apple allows Workers egress, otherwise **browser JSONP** to `itunes.apple.com` (Apple often returns 403 to Workers).
 - Catalog leans AKB48 main releases; unit / coupling tracks from the same era are included when they have Apple ids.
 - Sister-group exclusives are not the focus; years outside 2006–2013 are excluded.
